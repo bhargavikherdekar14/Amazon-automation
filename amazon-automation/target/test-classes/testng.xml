@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Amazon India Automation Suite" verbose="2">
+
+    <test name="Amazon Functional Tests" preserve-order="true">
+        <classes>
+            <class name="com.amazon.tests.AmazonTest">
+                <methods>
+                    <!-- Run positive test first, then negative -->
+                    <include name="testSearchFilterAndAddToCart"/>
+                    <include name="testInvalidSearchShowsNoResults"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
